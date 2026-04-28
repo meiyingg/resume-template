@@ -8,6 +8,10 @@
 
 </div>
 
+<div align="right">
+  <strong>简体中文</strong> | <a href="./README_en.md">English</a>
+</div>
+
 ## 📖 简介 | Introduction
 
 今天，我决定将压箱底的个人简历模板正式开源。
