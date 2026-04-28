@@ -1,0 +1,213 @@
+%------------------------
+% Resume Template
+% Author : LI FENYONG (Adapted)
+% Github: github.com/meiyingg
+%------------------------
+
+\documentclass[a4paper,11pt]{article} 
+
+% --- Font & Formatting ---
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes} % Elegant Times-like font
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{lastpage} 
+\usepackage{xcolor} 
+\usepackage{graphicx} 
+\usepackage{wrapfig}  
+
+% hyperref must be loaded last
+\usepackage[hidelinks]{hyperref}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.530in}
+\addtolength{\evensidemargin}{-0.375in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.45in}
+\addtolength{\textheight}{1in}
+
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot[C]{\textbf{Page \thepage\ of \pageref{LastPage}}} 
+\renewcommand{\headrulewidth}{0pt} 
+\renewcommand{\footrulewidth}{0pt} 
+
+\urlstyle{rm}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting 
+\titleformat{\section}{
+  \vspace{-10pt}\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item\small{
+    \textbf{#1}{: #2 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{#3} & \textit{#4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-3pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-----------------------------
+%%%%%%  CV STARTS HERE  %%%%%%
+
+\begin{document}
+
+%----------HEADING-----------------
+\vspace*{10pt} 
+
+\begin{center}
+    {\textbf{\Huge Xiuyuan Lin}} \\ \vspace{8pt} 
+    \small Nationality: China \quad|\quad Location: Beijing, China \\ \vspace{4pt}
+    \small Email: linxiuyuan@example.com \quad|\quad Phone: +86-139-0000-0000 \quad|\quad Github: github.com/meiyingg
+\end{center}
+
+\vspace{15pt}
+
+%-----------EDUCATION-----------------
+\section{EDUCATION}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Tsinghua University}{Beijing, China}
+      {M.S. in Computer Science and Technology}{Sep. 2023 -- Jun. 2026 (Expected)}
+    \resumeItemListStart
+        \resumeItem{GPA}{3.98/4.00 (\textbf{Top 5\%})}
+        \resumeItem{Core Courses}{Advanced Distributed Algorithms (A+), Large-Scale Parallel Computing (A+), Fundamentals of Deep Learning (A+), Nonlinear Optimization (A).}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Tsinghua University}{Beijing, China}
+      {B.S. in Computer Science and Technology}{Sep. 2019 -- Jun. 2023}
+    \resumeItemListStart
+        \resumeItem{GPA}{3.95/4.00 (\textbf{Top 5\%})}
+        \resumeItem{Core Courses}{Data Structures (100), Operating Systems (98), Computer Networks (97), Compiler Principles (96).}
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\vspace{-5pt}
+
+%-----------SKILLS-----------------
+\section{SKILLS}
+  \resumeSubHeadingListStart
+    \resumeSubItem{Programming}{Proficient in C/C++ (C++17/20), Go, Python; Familiar with Rust, Java, SQL, Shell.}
+    \resumeSubItem{Architecture}{Distributed Consensus Protocols (Raft/Paxos), Storage Engine Design, eBPF Observability, RDMA.}
+    \resumeSubItem{Engineering}{Cloud Native Ecosystem (K8s/Prometheus/Envoy), RPC Frameworks (gRPC/Thrift), CI/CD Automation.}
+    \resumeSubItem{Languages}{TOEFL: 110; Strong proficiency in academic reading, technical writing, and professional communication.}
+  \resumeSubHeadingListEnd
+
+\vspace{-5pt}
+
+%-----------INTERNSHIP-----------------
+\section{INTERNSHIP EXPERIENCE}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Spark Computing Lab}{Beijing, China}
+      {System Architecture R\&D Intern}{Oct. 2023 -- Apr. 2024}
+    \resumeItemListStart
+        \resumeItem{Distributed Storage for LLMs}
+          {Led the design of a distributed parameter server framework for trillion-parameter models. Introduced a multi-level caching mechanism and zero-copy communication protocol, accelerating model weight loading by 60\% and significantly reducing cold-start latency for training tasks.}
+        \resumeItem{Low-Level Operator Optimization}
+          {Rewrote core Convolution and Attention operators for NVIDIA H100 architecture. Leveraged asynchronous computation features of Tensor Cores to increase FP8 inference throughput by 45\% without precision loss.}
+        \resumeItem{Large-Scale Cluster Stability}
+          {Developed an automated topology-aware scheduling plugin to achieve dynamic rebalancing of GPU resources. Reduced latency caused by communication bottlenecks by 20\% in a 512-GPU parallel training environment.}
+    \resumeItemListEnd
+    
+    \resumeSubheading
+          {Global Leading Search Engine Company}{Shanghai, China}
+          {Backend Developer Intern}{Mar. 2022 -- Sep. 2022}
+        \resumeItemListStart
+            \resumeItem{High-Concurrency Search System Refactoring}
+              {Participated in the architectural evolution of a search backend handling tens of billions of daily requests. Refactored the sorting and distribution middleware using Go's high-concurrency coroutines, successfully reducing P99 latency from 120ms to under 85ms.}
+            \resumeItem{Self-Healing \& Observability System}
+              {Built a kernel-level, zero-instrumentation observability system based on eBPF. Enabled second-level anomaly traffic detection and automated circuit-breaking, significantly enhancing system robustness under extreme loads.}
+        \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------------
+\section{PROJECTS}
+\resumeSubHeadingListStart
+    \item \small{\makebox[6.5cm][l]{\textbf{TitanDB: Distributed KV Store}}} \quad | \quad \textbf{Tech Stack:}\textit{ C++17, Raft, LevelDB, gRPC} \hfill Feb. 2024 \\
+    Developed a distributed key-value storage system supporting strong consistency for metadata management from disk layout up. Implemented the Raft consensus algorithm from scratch, optimizing Leader election and membership changes. Achieved a throughput of 100,000+ QPS in a 3-node cluster stress test.
+    \vspace{-4pt}
+    \item \small{\makebox[6.5cm][l]{\textbf{Kube-Mesh: Lightweight Service Mesh}}} \quad | \quad \textbf{Tech Stack:}\textit{ Go, Kubernetes CRD, Envoy} \hfill Sep. 2023 \\
+    Designed a service governance platform for cloud-native environments. Developed a Kubernetes Operator to dynamically manage Envoy sidecar injection, achieving millisecond-level traffic routing switching and mTLS mutual authentication. Gained 500+ Stars on GitHub.
+    \vspace{-4pt}
+    \item \small{\makebox[6.5cm][l]{\textbf{InferLLM: Edge Inference Engine}}} \quad | \quad \textbf{Tech Stack:}\textit{ C++, AVX-512, CUDA} \hfill Nov. 2022 \\
+    Wrote a custom matrix multiplication operator fusion scheme optimized for x86 instruction sets. Achieved fluent inference and generation for the Llama-7B model on standard laptops without relying on CUDA environments, matching the performance of mainstream SOTA frameworks.
+\resumeSubHeadingListEnd
+
+%-----------PUBLICATIONS & PATENTS-----------------
+\section{PUBLICATIONS \& PATENTS}
+\resumeSubHeadingListStart
+\resumeSubItem{Lin X., 2024.}{\href{https://example.com}{"Optimizing Communication Efficiency in Large-scale Distributed Training"}. \textit{NeurIPS 2024}. IEEE, 2024.}
+\resumeSubItem{Lin X., et al., 2023.}{\textbf{"A Heterogeneous Computing Task Scheduling System for Real-time Inference"}. \textit{CVPR 2023}. 2023.}
+\resumeSubItem{Lin X., 2023.}{\textit{"An Asynchronous Heterogeneous Computing Task Scheduling System Based on Hardware Acceleration"}. Chinese Patent: 202310888666.X (Authorized).}
+\resumeSubHeadingListEnd
+
+\vspace{5pt}
+
+%-----------HONORS & AWARDS-----------------
+\section{HONORS \& AWARDS}
+\resumeSubHeadingListStart
+    \item \textbf{Scholarships \& Academic Honors}
+    \resumeItemListStart
+        \vspace{-2pt}\item \small{\makebox[9.5cm][l]{\textbf{Tsinghua "Top Grade Scholarship"}} \quad|\quad \textit{Highest University Honor} \hfill Top 0.01\%}%
+        \vspace{-2pt}\item \small{\makebox[9.5cm][l]{\textbf{National Scholarship}} \quad|\quad \textit{Ministry of Education} \hfill 3 Consecutive Years}%
+    \resumeItemListEnd
+    \item \textbf{Competitions}
+    \resumeItemListStart
+        \vspace{-2pt}\item \small{\makebox[9.5cm][l]{\makebox[2.2cm][l]{\textbf{Gold Medal}} \textbf{ACM-ICPC Asia Regional Contest}} \quad|\quad \textit{ACM} \hfill 2022}%
+        \vspace{-2pt}\item \small{\makebox[9.5cm][l]{\makebox[2.2cm][l]{\textbf{Gold Medal}} \textbf{"Challenge Cup" National Competition}} \quad|\quad \textit{CCYL} \hfill 2023}%
+        \vspace{-2pt}\item \small{\makebox[9.5cm][l]{\makebox[2.2cm][l]{\textbf{Champion}} \textbf{Alibaba Tianchi Database Kernel Challenge}} \quad|\quad \textit{Alibaba Group} \hfill 2023}%
+        \vspace{-2pt}\item \small{\makebox[9.5cm][l]{\makebox[2.2cm][l]{\textbf{First Prize}} \textbf{Math. Contest in Modeling (MCM/ICM)}} \quad|\quad \textit{COMAP} \hfill 2021}%
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------LEADERSHIP-----------------
+\section{LEADERSHIP \& CAMPUS EXPERIENCE}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Student Assoc. of Science \& Technology, Dept. of CS, Tsinghua Univ.}{Beijing, China}
+      {President \quad / \quad Core Development Lead}{Sep. 2021 -- Jun. 2023}
+    \resumeItemListStart
+        \resumeItem{Event Organization}{Led the organization of the annual "THUCTF" campus competition. Built the evaluation system from scratch, attracting 800+ participants and expanding influence across universities in the Jing-Jin-Ji region.}
+        \resumeItem{Tech Infrastructure}{Initiated and maintained the university's first open-source mirror site and HPC public computing platform, providing over 500 TFLOPS of computing power with 10,000+ daily visits.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------COMMUNITY SERVICE-----------------
+\section{VOLUNTEER EXPERIENCE}
+\resumeSubHeadingListStart
+    \vspace{-4pt}
+    \item \small{\makebox[9.0cm][l]{\textbf{"Rural Youth Coders" Initiative}} \quad|\quad \textit{Instructor / Initiator} \hfill Aug. 2022}%
+    \vspace{-6pt}\item \small{\makebox[9.0cm][l]{\textbf{Beijing Winter Olympics}} \quad|\quad \textit{Event Service Specialist} \hfill Jan. 2022 -- Mar. 2022}%
+\resumeSubHeadingListEnd
+
+\end{document}

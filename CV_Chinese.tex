@@ -1,0 +1,226 @@
+%------------------------
+% Resume Template
+% Author : LI FENYONG (Adapted)
+% Github: github.com/meiyingg
+%------------------------
+
+\documentclass[a4paper,11pt]{article} 
+
+% --- 字体与中文排版优化 ---
+\PassOptionsToPackage{quiet}{fontspec}
+\usepackage[UTF8, scheme=plain, fontset=fandol]{ctex} 
+
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{lastpage} 
+\usepackage{xcolor} 
+\usepackage{graphicx} 
+\usepackage{wrapfig}  
+
+% hyperref 必须在所有宏包的最后加载
+\usepackage[hidelinks]{hyperref}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.530in}
+\addtolength{\evensidemargin}{-0.375in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.45in}
+\addtolength{\textheight}{1in}
+
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot[C]{\textbf{Page \thepage\ of \pageref{LastPage}}} 
+\renewcommand{\headrulewidth}{0pt} 
+\renewcommand{\footrulewidth}{0pt} 
+
+\urlstyle{rm}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting 
+\titleformat{\section}{
+  \vspace{-10pt}\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item\small{
+    \textbf{#1}{: #2 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{#3} & \textit{#4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-3pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-----------------------------
+%%%%%%  CV STARTS HERE  %%%%%%
+
+\begin{document}
+
+%----------HEADING-----------------
+\vspace*{20pt} 
+
+\begin{minipage}[c]{0.85\textwidth}
+    \begin{center}
+        {\textbf{\Huge 林修远}} \\ \vspace{12pt} 
+        
+        \small 国籍：中国 \quad|\quad 所在地：中国，北京 \\ \vspace{8pt} 
+        
+        \small 邮箱：linxiuyuan@example.com \quad|\quad 电话：+86-139-0000-0000 \quad|\quad Github: github.com/meiyingg
+    \end{center}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.12\textwidth}
+    \raggedleft
+    \includegraphics[width=\linewidth]{photo.jpg}
+\end{minipage}
+
+\vspace{20pt}
+
+%-----------EDUCATION-----------------
+\section{教育背景}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {清华大学}{中国，北京}
+      {计算机科学与技术 \quad 硕士}{2023年9月 – 2026年6月（预计）}
+    \resumeItemListStart
+        \resumeItem{GPA}{3.98/4.00（\textbf{专业排名前 5\%}）}
+        \resumeItem{主修课程}{高级分布式算法 (A+)、大规模并行计算 (A+)、深度学习基础 (A+)、非线性优化 (A)等。}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {清华大学}{中国，北京}
+      {计算机科学与技术 \quad 理学学士}{2019年9月 - 2023年6月}
+    \resumeItemListStart
+        \resumeItem{GPA}{3.95/4.00（\textbf{专业排名前 5\%}）}
+        \resumeItem{主修课程}{数据结构 (100)、操作系统 (98)、计算机网络 (97)、编译原理 (96)等。}
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\vspace{-5pt}
+
+%-----------SKILLS-----------------
+\section{技能与特长}
+  \resumeSubHeadingListStart
+    \resumeSubItem{编程语言}{精通 C/C++ (C++17/20)、Go、Python；熟练应用 Rust、Java、SQL、Shell 脚本。}
+    \resumeSubItem{系统架构}{精通分布式共识协议 (Raft/Paxos)、存储引擎设计、eBPF 网络观测及 RDMA 高性能通信。}
+    \resumeSubItem{工程能力}{精通云原生生态 (K8s/Prometheus/Envoy)、高性能 RPC 框架 (gRPC/thrift) 及 CI/CD 自动化流水线。}
+    \resumeSubItem{语言能力}{托福 (TOEFL) 110分；具备优秀的学术文献阅读、技术文档撰写及国际会议口语交流能力。}
+  \resumeSubHeadingListEnd
+
+\vspace{-5pt}
+
+%-----------Internship-----------------
+\section{实习经历}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {星火计算实验室}{中国，北京}
+      {系统架构研发实习生}{2023年10月 -- 2024年4月}
+    \resumeItemListStart
+        \resumeItem{万亿级参数模型存储引擎开发}
+          {主导设计了面向超大规模模型的分布式参数服务器框架，引入多级缓存机制与零拷贝通信协议，使模型权重加载速度提升 60\%，大幅降低了训练任务的冷启动时间。}
+        \resumeItem{底层算子库极致优化}
+          {针对 NVIDIA H100 架构重写了核心卷积与 Attention 算子，利用 Tensor Core 的异步计算特性，在保持精度的前提下将 FP8 推理吞吐率提高了 45\%。}
+        \resumeItem{大规模集群稳定性保障}
+          {开发了自动化拓扑感知调度插件，实现了 GPU 算力资源的动态重平衡，在 512 卡规模的并行实验中将通信瓶颈导致的耗时降低了 20\%。}
+    \resumeItemListEnd
+    
+    \resumeSubheading
+          {某全球知名搜索引擎公司}{中国，上海}
+          {后端开发工程师（实习）}{2022年3月 -- 2022年9月}
+        \resumeItemListStart
+            \resumeItem{高并发检索系统重构}
+              {参与处理日均百亿级请求的搜索后端架构演进，利用 Go 语言的高并发协程特性重构了排序分发中间件，成功将系统 P99 延迟从 120ms 降低至 85ms 以内。}
+            \resumeItem{故障自愈与监控体系建设}
+              {基于 eBPF 技术构建了内核级无感观测系统，实现了生产环境秒级的异常流量识别与自动熔断切流，显著提升了搜索服务在极端负载下的鲁棒性。}
+        \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------Projects-----------------
+\section{项目经历}
+\resumeSubHeadingListStart
+    \item \small{\makebox[5.0cm][l]{\textbf{TitanDB: 分布式 KV 存储系统}}} \quad | \quad \textbf{技术栈：}\textit{C++17, Raft, LevelDB, gRPC} \hfill 2024年2月 \\
+    从底层磁盘布局开始，实现了一个支持强一致性元数据管理的分布式键值系统。自主实现了 Raft 共识协议，并针对 Leader 选举和成员变更进行了优化，在 3 节点集群压测中展现出十万级 QPS 的高性能吞吐表现。
+    \vspace{-4pt}
+    \item \small{\makebox[5.0cm][l]{\textbf{Kube-Mesh: 轻量级服务网格}}} \quad | \quad \textbf{技术栈：}\textit{Go, Kubernetes CRD, Envoy} \hfill 2023年9月 \\
+    设计并实现了一个面向云原生环境的服务治理平台。通过编写 Kubernetes Operator 动态管理 Envoy 侧车注入，实现了毫秒级的流量路由切换与 mTLS 双向安全加密通信，已在 GitHub 获得 500+ Stars。
+    \vspace{-4pt}
+    \item \small{\makebox[5.0cm][l]{\textbf{InferLLM: 边缘侧推理框架}}} \quad | \quad \textbf{技术栈：}\textit{C++, AVX-512, CUDA} \hfill 2022年11月 \\
+    针对 x86 指令集手写了矩阵乘法算子融合方案，在不依赖 CUDA 环境的普通笔记本上实现了 Llama-7B 模型的流畅推理生成，性能对标主流 SOTA 框架。
+\resumeSubHeadingListEnd
+
+%-----------Publications-----------------
+\section{科研经历}
+\resumeSubHeadingListStart
+\resumeSubItem{Lin X., 2024.}{\href{https://example.com}{"Optimizing Communication Efficiency in Large-scale Distributed Training"}. \textit{NeurIPS 2024 机器学习顶级会议}. IEEE, 2024.}
+\resumeSubItem{Lin X., et al., 2023.}{\textbf{"A Heterogeneous Computing Task Scheduling System for Real-time Inference"}. \textit{CVPR 2023 计算机视觉与模式识别会议}. 2023.}
+\resumeSubItem{林修远, 2023.}{\textit{“一种基于硬件加速的异步异构计算任务调度系统”}. 中国发明专利：202310888666.X (已授权).}
+\resumeSubItem{林修远, 2024.}{\textit{“一种面向隐私计算的高并发加密数据处理方法”}. 中国发明专利：202410999888.Y (实质审查中).}
+\resumeSubHeadingListEnd
+
+\vspace{5pt}
+
+%-----------Scholarships-----------------
+\section{荣誉奖项}
+\resumeSubHeadingListStart
+    \item \textbf{奖学金与综合荣誉}
+    \resumeItemListStart
+        \vspace{-2pt}\item \small{\makebox[10.5cm][l]{\textbf{清华大学“特等奖学金”}} \quad|\quad \textit{校级最高荣誉} \hfill 排名前 0.01\%}%
+        \vspace{-2pt}\item \small{\makebox[10.5cm][l]{\textbf{本科生国家奖学金}} \quad|\quad \textit{教育部} \hfill 连续三年获得}%
+    \resumeItemListEnd
+    \item \textbf{学科与技术竞赛}
+    \resumeItemListStart
+        \vspace{-2pt}\item \small{\makebox[10.5cm][l]{\makebox[1.8cm][l]{\textbf{金奖}} \textbf{ACM-ICPC 国际大学生程序设计竞赛（亚洲区）}} \quad|\quad \textit{ACM} \hfill 2022年}%
+        \vspace{-2pt}\item \small{\makebox[10.5cm][l]{\makebox[1.8cm][l]{\textbf{金奖}} \textbf{“挑战杯”全国大学生课外学术科技作品竞赛}} \quad|\quad \textit{共青团中央} \hfill 2023年}%
+        \vspace{-2pt}\item \small{\makebox[10.5cm][l]{\makebox[1.8cm][l]{\textbf{冠军}} \textbf{阿里云天池数据库内核挑战赛}} \quad|\quad \textit{阿里巴巴集团} \hfill 2023年}%
+        \vspace{-2pt}\item \small{\makebox[10.5cm][l]{\makebox[1.8cm][l]{\textbf{一等奖}} \textbf{美国大学生数学建模竞赛 (MCM/ICM)}} \quad|\quad \textit{COMAP} \hfill 2021年}%
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------Leadership-----------------
+\section{校园经历}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {清华大学计算机系学生科协}{北京}
+      {主席 \quad / \quad 核心开发组负责人}{2021年9月 - 2023年6月}
+    \resumeItemListStart
+        \resumeItem{大型赛事筹办}{主导筹办了年度“清华校赛（THUCTF）”，负责全流程测评系统搭建，吸引全校 800+ 选手参与，影响力覆盖京津冀多所高校。}
+        \resumeItem{技术生态建设}{发起并维护了校内首个开源镜像站与 HPC 计算公用平台，为全校学生提供了超过 500 TFLOPS 的算力支持，日均访问量破万。}
+        \resumeItem{技术布道}{组织了 20+ 场“极客沙龙”技术分享会，邀请业内顶级专家面对面交流，极大提升了校园内的开源技术氛围。}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------Community Service-----------------
+\section{志愿服务}
+\resumeSubHeadingListStart
+    \item \small{\makebox[8.2cm][l]{\textbf{“乡村少年码农”扶持计划}} \quad|\quad \textit{教学志愿者/发起人} \hfill 2022年8月}%
+    \item \small{\makebox[8.2cm][l]{\textbf{北京冬奥会志愿者}} \quad|\quad \textit{赛事服务专员} \hfill 2022年1月 -- 2022年3月}%
+\resumeSubHeadingListEnd
+
+\end{document}
