@@ -1,48 +1,48 @@
 <div align="center">
 
-# 🚀 属于 AI 时代的 LaTeX 简历模板
-**The AI-Era LaTeX Resume Template**
+# 🚀 The AI-Era LaTeX Resume Template
+**属于 AI 时代的 LaTeX 简历模板**
 
-[![中文版 (Chinese)](https://img.shields.io/badge/🧑‍🎓_中文版-CV__Chinese.tex-1f425f?style=for-the-badge)](./CV_Chinese.tex)
-[![英文版 (English)](https://img.shields.io/badge/👨‍🎓_英文版-CV__English.tex-cb3837?style=for-the-badge)](./CV_English.tex)
+[![Chinese Version (中文版)](https://img.shields.io/badge/🧑‍🎓_Chinese-CV__Chinese.tex-1f425f?style=for-the-badge)](./CV_Chinese.tex)
+[![English Version (英文版)](https://img.shields.io/badge/👨‍🎓_English-CV__English.tex-cb3837?style=for-the-badge)](./CV_English.tex)
 
 </div>
 
 <div align="right">
-  <strong>简体中文</strong> | <a href="./README_en.md">English</a>
+  <strong>English</strong> | <a href="./README_zh.md">简体中文</a>
 </div>
 
-## 📖 简介 | Introduction
+## 📖 Introduction
 
-今天，我决定将压箱底的个人简历模板正式开源。
+Today, I've decided to open-source my personal, carefully crafted resume template.
 
-这份模板的底层骨架，最早源自于某大厂 HR 私下分享的优秀参考模板。在此基础上，我结合了身边众多业内大佬、前辈的修改建议，以及我自己在一线求职过程中的实际面评反馈，前前后后迭代了无数个版本。今天发布的，正是我反复修修改改打磨出来的**最终“完全体”**。
+The foundation of this template originated from an excellent reference template privately shared by an HR professional at a top tech company. Building upon it, I incorporated modification suggestions from many industry experts and seniors around me, as well as the actual interview feedback. After countless iterations, this is the **ultimate "complete" version** that I have polished.
 
-## ✨ 为什么称之为“属于 AI 时代的简历模板”？
+## ✨ Why call it "The AI-Era Resume Template"?
 
-在过去写简历时，我们常常被 Word 中“该死的”行距、对齐和字体缩进折磨得焦头烂额。
-这份模板基于 **LaTeX** 编写，不仅拥有极其严谨的排版逻辑，而且在如今的 AI 时代，**你完全不需要懂任何一行代码**，只需简单几步即可带走完美排版：
+In the past when writing resumes, we were often tormented by Word's "damn" line spacing, alignment, and font indents.
+This template is written based on **LaTeX**, which not only possesses extremely rigorous typesetting logic but also, in today's AI era, **you don't need to understand a single line of code**. You can take away perfect typesetting in just a few simple steps:
 
-### 🤖 极简 AI 填充法（零基础小白友好）
+### 🤖 Minimalist AI Filling Method (Beginner Friendly)
 
-1. **获取源码**：下载本项目中提供的 `.tex` 代码文件（根据需要选择中文版或英文版）。
-2. **扔给 AI**：把这段代码，连同你个人的大白话经历描述，直接丢给 ChatGPT、Kimi、豆包 或任何你常用的 AI 助手。
-3. **附上 Prompt（提示词）**：
-   > “这是我的个人经历，请帮我把内容准确地填到这段 LaTeX 简历代码中。请务必保持代码原有的结构、指令和排版不要有任何变动。”
-4. **一键生成**：将 AI 吐出的完整代码复制，直接贴进 [Overleaf](https://www.overleaf.com/)（免费的在线 LaTeX 编译器）中跑一下。
+1. **Get the Source Code**: Download the `.tex` code file provided in this project (choose Chinese or English version as needed).
+2. **Give it to AI**: Throw this code, along with your personal experience described in plain words, directly to ChatGPT, Claude, Gemini, or any AI assistant you frequently use.
+3. **Attach the Prompt**:
+   > "Here is my personal experience. Please help me accurately fill the content into this LaTeX resume code. Please be sure to keep the original structure, commands, and typesetting of the code completely unchanged."
+4. **Generate with One Click**: Copy the complete code spat out by AI, and paste it directly into [Overleaf](https://www.overleaf.com/) (a free online LaTeX compiler) to run it.
 
-出来的 PDF 会为你展现完美的间距与严丝合缝的对齐，排版强迫症看着简直能引起极度舒适。无论是初出茅庐的应届生，还是干货满满的社招老兵，AI 都可以帮你按照这个美观的骨架完美适配。
+The resulting PDF will show you perfect spacing and seamless alignment. Whether you are a fresh graduate or an experienced professional, AI can help you perfectly adapt according to this beautiful skeleton.
 
-## 🌟 特色 | Features
+## 🌟 Features
 
-- 🌐 **双语支持**：内置 [CV_Chinese.tex](./CV_Chinese.tex) 与 [CV_English.tex](./CV_English.tex) ，中英排版各自优化。
-- 🎯 **极简专业**：剔除花哨的无用设计，专注于凸显核心优势，完全符合大厂 ATS 机筛与 HR 快速浏览的标准。
-- ⚙️ **无痛修改**：把排版交给 LaTeX，把措辞交给 AI，把有限的精力全部用在梳理打磨你自身的经历亮点上。
+- 🌐 **Bilingual Support**: Built-in [CV_Chinese.tex](./CV_Chinese.tex) and [CV_English.tex](./CV_English.tex), with optimized typesetting for both.
+- 🎯 **Minimalist & Professional**: Eliminates useless fancy designs, focuses on highlighting core strengths, and fully complies with ATS screening and HR quick browsing standards.
+- ⚙️ **Painless Modification**: Leave the typesetting to LaTeX, leave the wording to AI, and spend all your limited energy on organizing and polishing your own experience highlights.
 
-## 🙏 致谢 | Acknowledgements
+## 🙏 Acknowledgements
 
-在简历模板的迭代与代码重构过程中，本模板参考了开发者 **Anubhav Singh** 出色的开源简历模板设计，在此对其卓越的开源工作表示特别鸣谢。
+During the iteration and code refactoring of this resume template, this template referenced the excellent open-source resume template design by developer **Anubhav Singh**. Special thanks for his outstanding open-source work.
 
-## 📝 寄语 | Best Wishes
+## 📝 Best Wishes
 
-希望这套开源模板能帮大家省下宝贵的时间。祝大家都能顺利度过招聘季，斩获满意的 Offer！🎉
+I hope this open-source template can help save everyone's precious time. I wish you all a smooth recruiting season and successfully securing satisfactory Offers! 🎉
